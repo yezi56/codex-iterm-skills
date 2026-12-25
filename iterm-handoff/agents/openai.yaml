@@ -1,0 +1,4 @@
+interface:
+  display_name: "交接到新标签页"
+  short_description: "整理当前任务，在同一 iTerm2 窗口启动新 Codex 读取交接并确认"
+  default_prompt: "用 $iterm-handoff 生成交接文档，在新标签页打开 Codex 并确认已读。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "联系同窗口的 Codex"
+  short_description: "按 iTerm2 标签页序号或对话名联系另一个 Codex 并核实回复"
+  default_prompt: "用 $iterm-peer 列出当前窗口能联系的其他 Codex 对话。"
